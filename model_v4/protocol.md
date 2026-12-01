@@ -1,0 +1,7 @@
+﻿# Research design
+
+Keep the v3 20-session target, archived origin calendar and identical-date evaluation. Fit annually for 2015–2023, then freeze January 2024 weights through validation, test and follow-up. Require target dates at least 14 calendar days before fit. Use prior-session market inputs only and the current CL=F anchor. This is retrospective research; later splits have previously been examined.
+
+Compare a constant futures point forecast with a two-part forecast of the futures error (logistic sign probability times separate conditional up/down sizes), and the same sign model with constant side sizes. Compare unconditional empirical intervals with conditional linear 10th/50th/90th quantiles and a historical distribution conditioned on low/high prior-session implied volatility (training upper quartile). Score Brier loss for absolute spot moves of at least $10, MAE of magnitude, coverage, interval width, interval score and pinball loss. Gate the two-part correction by whether it beat futures within each regime during 2015–2019 on matured labels. Freeze this rule before inspecting subsequent periods.
+
+Expand the pinned local LLM to every fifth usable origin per split after November 5, 2024. Compare otherwise identical market/fundamentals prompts with and without up to two strictly earlier EIA oil-market headlines from the preceding 30 days. Exclude same-day releases. Do not select headlines by outcome. Overlapping horizons limit effective sample size. Investigate large errors separately using dated sources after forecasts are fixed.
