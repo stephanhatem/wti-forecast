@@ -53,6 +53,7 @@ WTI_FILE = "Cushing_OK_WTI_Spot_Price_FOB.csv"
 BRENT_FILE = "Europe_Brent_Spot_Price_FOB.csv"
 FUTURES_FILE = "PET_PRI_FUT_S1_D.xls"
 WEEKLY_FILE = "PET_SUM_SNDW_DCUS_NUS_W.xls"
+YAHOO_FUTURES_FILE = DATA_DIR / "raw" / "yahoo_cl_futures.csv"
 
 # (sheet, EIA column name) -> short name
 WEEKLY_SERIES = {
@@ -182,6 +183,16 @@ def build_dataset(start: str = "2009-01-01", save: bool = False):
     daily["wti_filled"] = daily["wti_raw"].isna() & daily["wti"].notna()
     daily["brent"] = _align(brent, calendar)
     daily[["f1", "f2", "f3", "f4"]] = _align(futures, calendar)
+
+    # Yahoo's rolling contract is kept separate from EIA's numbered contracts.
+    # Exact-date matching avoids mistaking stale or holiday prices for a quote.
+    if YAHOO_FUTURES_FILE.exists():
+        yahoo = pd.read_csv(YAHOO_FUTURES_FILE, parse_dates=["date"], index_col="date")
+        if yahoo.index.has_duplicates or "close" not in yahoo:
+            raise ValueError("Invalid Yahoo futures file: expected unique dates and a close column")
+        daily["yahoo_cl"] = yahoo["close"].reindex(calendar)
+    else:
+        daily["yahoo_cl"] = float("nan")
 
     # Latest weekly values that had been released by each trading day.
     released = weekly.reset_index().sort_values("release_date")

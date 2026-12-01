@@ -30,6 +30,11 @@ def persistence_forecast(daily: pd.DataFrame) -> pd.Series:
     return daily["wti"].rename("persistence")
 
 
+def yahoo_futures_forecast(daily: pd.DataFrame) -> pd.Series:
+    """Yahoo CL=F close, a rolling-contract proxy, not a fixed delivery month."""
+    return daily["yahoo_cl"].rename("yahoo_cl")
+
+
 def futures_forecast(daily: pd.DataFrame, contract: str = "f1") -> pd.Series:
     """Forecast for t+20 is the price of one futures contract at t.
 
