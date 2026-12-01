@@ -1,0 +1,7 @@
+# Forecast evaluation protocol
+
+The first comparison trains on expanding samples and forecasts 2016 through 2023 one year at a time. The market-feature Huber model led on average annual dollar MAE. To examine sensitivity to scale and regime, a second comparison will test whether predicting a change relative to recent volatility stabilizes the model, whether using only the most recent five years helps, and whether Brent futures and option-implied oil volatility add information. Each prediction must use daily and weekly inputs available by the forecast origin and labels maturing before the fit date. Annual folds can contain overlapping outcomes across years.
+
+Select from these candidates on mean annual MAE in 2016-2023, with the same origin dates for all candidates. Break numerical ties in favor of the first candidate. Report historical selection uncertainty and winnings by year. Freeze this choice before calculating scores on the project's validation and test labels and the newly matured October forecast origins. Prior experiments already examined the validation and test periods. Treat the live split as a short follow-up with substantial overlap. Estimate intervals and differences using historical forecast errors and blocks of at least 20 origins.
+
+The second input set uses the Yahoo closing quote for Brent and the Cboe oil volatility index. Scores are conditional on end-of-day availability of all series, including the day's spot assessments. Real-time publication timestamps and original EIA vintages are not supplied.
