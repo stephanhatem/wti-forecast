@@ -1,0 +1,7 @@
+# Pre-scoring experiment design
+
+Use the existing 20-session target. Forecast at the close of the origin session, anchor to that day's Yahoo CL=F close, and lag every other predictor by one project session. Current-vintage inventory statistics are diagnostic only. The tradable refining margin represents downstream demand imperfectly.
+
+Fit a ridge model to the futures residual, a tail-weighted least squares variant, and a classifier estimating positive residual probability. Test additional macro/industrial/sentiment features and a half-strength correction. Fit models on expanding historical data with labels observed strictly before the next fold. Rank candidates by equal-year MAE in 2015-2019 using labels matured before 2020. Include unchanged futures as a candidate. Freeze the choice and audit 2020-2023, then score the already examined validation, test and follow-up periods without further selection. Store full and leave-group-out forecasts on identical dates.
+
+Compare the original LLM's predicted change with previous 20-session price change. Separately run a fixed Nov 2024 language model with trend-only and market-relative evidence prompts. Balance answer positions, scale its correction by prior volatility, and test a fixed equal-weight hybrid. Run the original 20 dates plus every 20th usable test and follow-up origin. Report post-checkpoint dates separately. No tuning to these observations.
