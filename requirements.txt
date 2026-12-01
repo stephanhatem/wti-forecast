@@ -9,3 +9,5 @@ jupyter
 torch
 openai
 python-dotenv
+
+databento
