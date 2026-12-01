@@ -1,0 +1,2246 @@
+[
+ {
+  "date": "2024-01-02",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.991653294427249,
+  "signal": 0.010419661800066649,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.24004650115966797,
+     0.342083215713501,
+     0.41787031292915344
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19971685111522675,
+     0.41105273365974426,
+     0.389230340719223
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.231175497174263,
+     0.3995627164840698,
+     0.3692617416381836
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-01-02",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.991653294427249,
+  "signal": -0.030108610788981083,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves. The futures-minus-spot spread at the previous close was -0.03 moves. The refining margin changed by -0.33 moves over four weeks. The dollar index changed by -2.2 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18614956736564636,
+     0.3312334418296814,
+     0.48261702060699463
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves. The futures-minus-spot spread at the previous close was -0.03 moves. The refining margin changed by -0.33 moves over four weeks. The dollar index changed by -2.2 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13812974095344543,
+     0.3552559018135071,
+     0.5066143870353699
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves. The futures-minus-spot spread at the previous close was -0.03 moves. The refining margin changed by -0.33 moves over four weeks. The dollar index changed by -2.2 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15525773167610168,
+     0.3906925320625305,
+     0.454049676656723
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-01-31",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.087666133040649,
+  "signal": 0.014231368899345398,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22774077951908112,
+     0.34015896916389465,
+     0.43210023641586304
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1946837604045868,
+     0.4111468195915222,
+     0.394169420003891
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2251819670200348,
+     0.40382471680641174,
+     0.37099331617355347
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-01-31",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.087666133040649,
+  "signal": -0.02786288658777869,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves. The futures-minus-spot spread at the previous close was -0.08 moves. The refining margin changed by +0.30 moves over four weeks. The dollar index changed by +2.1 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.17649811506271362,
+     0.3221200108528137,
+     0.5013818740844727
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves. The futures-minus-spot spread at the previous close was -0.08 moves. The refining margin changed by +0.30 moves over four weeks. The dollar index changed by +2.1 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13375423848628998,
+     0.3446895182132721,
+     0.5215562582015991
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves. The futures-minus-spot spread at the previous close was -0.08 moves. The refining margin changed by +0.30 moves over four weeks. The dollar index changed by +2.1 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15094801783561707,
+     0.38255369663238525,
+     0.4664982557296753
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-02-29",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.729445642330746,
+  "signal": 0.011123955249786377,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.20 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2360733151435852,
+     0.3416154086589813,
+     0.42231127619743347
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.20 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1975780576467514,
+     0.41167494654655457,
+     0.3907470405101776
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.20 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22874227166175842,
+     0.4025362730026245,
+     0.3687214255332947
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-02-29",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.729445642330746,
+  "signal": -0.030596986413002014,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.20 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.44 moves over four weeks. The dollar index changed by +0.6 points. Oil implied volatility was 31%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18132349848747253,
+     0.31857213377952576,
+     0.5001043081283569
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.20 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.44 moves over four weeks. The dollar index changed by +0.6 points. Oil implied volatility was 31%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13540981709957123,
+     0.3398681581020355,
+     0.5247220396995544
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.20 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.44 moves over four weeks. The dollar index changed by +0.6 points. Oil implied volatility was 31%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15298743546009064,
+     0.37870532274246216,
+     0.4683071970939636
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-03-28",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.860766129780652,
+  "signal": 0.010965431729952457,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.56 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23576518893241882,
+     0.3373607099056244,
+     0.4268740713596344
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.56 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19789716601371765,
+     0.4055330753326416,
+     0.3965698182582855
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.56 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22952179610729218,
+     0.39669764041900635,
+     0.37378057837486267
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-03-28",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.860766129780652,
+  "signal": -0.029495110114415524,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.56 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by +1.63 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 27%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.17959988117218018,
+     0.31857362389564514,
+     0.5018265843391418
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.56 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by +1.63 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 27%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1353631615638733,
+     0.3401646912097931,
+     0.524472177028656
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.56 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by +1.63 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 27%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15201130509376526,
+     0.3784158527851105,
+     0.46957290172576904
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-04-26",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.435034563444689,
+  "signal": 0.011096606651941898,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.62 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23650221526622772,
+     0.3377949893474579,
+     0.4257027804851532
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.62 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1981889307498932,
+     0.40589243173599243,
+     0.3959186375141144
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.62 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2297103852033615,
+     0.39559492468833923,
+     0.37469467520713806
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-04-26",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.435034563444689,
+  "signal": -0.029489293694496155,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.62 typical four-week moves. The futures-minus-spot spread at the previous close was -0.30 moves. The refining margin changed by -0.19 moves over four weeks. The dollar index changed by +1.2 points. Oil implied volatility was 28%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1807519644498825,
+     0.32008254528045654,
+     0.49916550517082214
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.62 typical four-week moves. The futures-minus-spot spread at the previous close was -0.30 moves. The refining margin changed by -0.19 moves over four weeks. The dollar index changed by +1.2 points. Oil implied volatility was 28%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13564640283584595,
+     0.3425058424472809,
+     0.5218477845191956
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.62 typical four-week moves. The futures-minus-spot spread at the previous close was -0.30 moves. The refining margin changed by -0.19 moves over four weeks. The dollar index changed by +1.2 points. Oil implied volatility was 28%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1521734893321991,
+     0.3797129690647125,
+     0.4681135416030884
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-05-24",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.454279432541187,
+  "signal": 0.01353705426057178,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -1.67 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23685866594314575,
+     0.3452727794647217,
+     0.4178685247898102
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.67 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.20025035738945007,
+     0.41752636432647705,
+     0.38222330808639526
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.67 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22952152788639069,
+     0.4052232801914215,
+     0.3652552664279938
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-05-24",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.454279432541187,
+  "signal": -0.029187768697738647,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -1.67 typical four-week moves. The futures-minus-spot spread at the previous close was -0.13 moves. The refining margin changed by -0.75 moves over four weeks. The dollar index changed by -0.5 points. Oil implied volatility was 29%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18309110403060913,
+     0.32548007369041443,
+     0.49142885208129883
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.67 typical four-week moves. The futures-minus-spot spread at the previous close was -0.13 moves. The refining margin changed by -0.75 moves over four weeks. The dollar index changed by -0.5 points. Oil implied volatility was 29%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13724032044410706,
+     0.3498750329017639,
+     0.5128846764564514
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.67 typical four-week moves. The futures-minus-spot spread at the previous close was -0.13 moves. The refining margin changed by -0.75 moves over four weeks. The dollar index changed by -0.5 points. Oil implied volatility was 29%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15294793248176575,
+     0.3858393430709839,
+     0.4612126648426056
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-06-25",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.029551785733651,
+  "signal": 0.011858254671096802,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.86 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2342325747013092,
+     0.3377301096916199,
+     0.42803728580474854
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.86 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19651615619659424,
+     0.40667983889579773,
+     0.39680397510528564
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.86 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22848033905029297,
+     0.396586149930954,
+     0.37493348121643066
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-06-25",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.029551785733651,
+  "signal": -0.030864695707956913,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.86 typical four-week moves. The futures-minus-spot spread at the previous close was -0.17 moves. The refining margin changed by -0.34 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 25%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18059208989143372,
+     0.3198384642601013,
+     0.4995694160461426
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.86 typical four-week moves. The futures-minus-spot spread at the previous close was -0.17 moves. The refining margin changed by -0.34 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 25%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13535693287849426,
+     0.34029507637023926,
+     0.5243480205535889
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.86 typical four-week moves. The futures-minus-spot spread at the previous close was -0.17 moves. The refining margin changed by -0.34 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 25%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15177413821220398,
+     0.3792926073074341,
+     0.46893325448036194
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-07-24",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.760637300270242,
+  "signal": 0.010814319054285704,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.76 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23869912326335907,
+     0.34247156977653503,
+     0.4188293516635895
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.76 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19836583733558655,
+     0.41143497824668884,
+     0.39019912481307983
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.76 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2300402969121933,
+     0.39896342158317566,
+     0.3709963262081146
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-07-24",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.760637300270242,
+  "signal": -0.030221685767173767,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.76 typical four-week moves. The futures-minus-spot spread at the previous close was -0.22 moves. The refining margin changed by +0.07 moves over four weeks. The dollar index changed by -1.0 points. Oil implied volatility was 27%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18244941532611847,
+     0.3280905783176422,
+     0.4894599914550781
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.76 typical four-week moves. The futures-minus-spot spread at the previous close was -0.22 moves. The refining margin changed by +0.07 moves over four weeks. The dollar index changed by -1.0 points. Oil implied volatility was 27%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1353941708803177,
+     0.35154563188552856,
+     0.5130602121353149
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.76 typical four-week moves. The futures-minus-spot spread at the previous close was -0.22 moves. The refining margin changed by +0.07 moves over four weeks. The dollar index changed by -1.0 points. Oil implied volatility was 27%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1522102952003479,
+     0.3883713483810425,
+     0.4594183564186096
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-08-21",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 7.543589470886186,
+  "signal": 0.010488445560137394,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.39 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.240322545170784,
+     0.34482839703559875,
+     0.41484904289245605
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.39 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19972005486488342,
+     0.4141394793987274,
+     0.38614049553871155
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.39 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23049241304397583,
+     0.40155255794525146,
+     0.3679550886154175
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-08-21",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 7.543589470886186,
+  "signal": -0.02981211245059967,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.39 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.47 moves over four weeks. The dollar index changed by -3.0 points. Oil implied volatility was 32%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18553228676319122,
+     0.3294934332370758,
+     0.48497429490089417
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.39 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.47 moves over four weeks. The dollar index changed by -3.0 points. Oil implied volatility was 32%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13760553300380707,
+     0.35429805517196655,
+     0.50809645652771
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.39 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.47 moves over four weeks. The dollar index changed by -3.0 points. Oil implied volatility was 32%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1545160412788391,
+     0.38959598541259766,
+     0.4558880031108856
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-09-19",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 8.103852235365187,
+  "signal": 0.010503465930620848,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.42 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2399543672800064,
+     0.3429407775402069,
+     0.4171048402786255
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.42 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1995815634727478,
+     0.4122011065483093,
+     0.38821732997894287
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.42 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23089879751205444,
+     0.4005226492881775,
+     0.3685785233974457
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-09-19",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 8.103852235365187,
+  "signal": -0.02978182832400006,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.42 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by -0.66 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18578121066093445,
+     0.32831212878227234,
+     0.48590660095214844
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.42 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by -0.66 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13851304352283478,
+     0.35261625051498413,
+     0.5088707208633423
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.42 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by -0.66 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.155053973197937,
+     0.38827037811279297,
+     0.4566756784915924
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-10-18",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 9.172424061168154,
+  "signal": 0.01046496133009589,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.07 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23615673184394836,
+     0.34758007526397705,
+     0.4162631928920746
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.07 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19626083970069885,
+     0.41644978523254395,
+     0.3872894048690796
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.07 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2282072752714157,
+     0.4060792326927185,
+     0.3657134771347046
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-10-18",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 9.172424061168154,
+  "signal": -0.03150613605976105,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.07 typical four-week moves. The futures-minus-spot spread at the previous close was -0.06 moves. The refining margin changed by +0.21 moves over four weeks. The dollar index changed by +3.2 points. Oil implied volatility was 47%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1817588359117508,
+     0.3304133713245392,
+     0.4878278076648712
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.07 typical four-week moves. The futures-minus-spot spread at the previous close was -0.06 moves. The refining margin changed by +0.21 moves over four weeks. The dollar index changed by +3.2 points. Oil implied volatility was 47%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13289767503738403,
+     0.35288354754447937,
+     0.5142187476158142
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.07 typical four-week moves. The futures-minus-spot spread at the previous close was -0.06 moves. The refining margin changed by +0.21 moves over four weeks. The dollar index changed by +3.2 points. Oil implied volatility was 47%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15104719996452332,
+     0.39029937982559204,
+     0.45865342020988464
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-11-18",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 7.221958839102156,
+  "signal": 0.010419661800066649,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.24004650115966797,
+     0.342083215713501,
+     0.41787031292915344
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19971685111522675,
+     0.41105273365974426,
+     0.389230340719223
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.231175497174263,
+     0.3995627164840698,
+     0.3692617416381836
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-11-18",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 7.221958839102156,
+  "signal": -0.03092314302921295,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves. The futures-minus-spot spread at the previous close was -0.04 moves. The refining margin changed by +0.08 moves over four weeks. The dollar index changed by +2.9 points. Oil implied volatility was 35%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18157221376895905,
+     0.32977646589279175,
+     0.4886513948440552
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves. The futures-minus-spot spread at the previous close was -0.04 moves. The refining margin changed by +0.08 moves over four weeks. The dollar index changed by +2.9 points. Oil implied volatility was 35%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13412266969680786,
+     0.3519119918346405,
+     0.5139653086662292
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.54 typical four-week moves. The futures-minus-spot spread at the previous close was -0.04 moves. The refining margin changed by +0.08 moves over four weeks. The dollar index changed by +2.9 points. Oil implied volatility was 35%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1510685384273529,
+     0.38886383175849915,
+     0.46006762981414795
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-12-17",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.936704632807269,
+  "signal": 0.011173586050669315,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.75 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23465707898139954,
+     0.33865851163864136,
+     0.4266844093799591
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.75 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19690479338169098,
+     0.4067285656929016,
+     0.3963666260242462
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.75 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2285822629928589,
+     0.3974507749080658,
+     0.3739669919013977
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2024-12-17",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.936704632807269,
+  "signal": -0.03034721314907074,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.75 typical four-week moves. The futures-minus-spot spread at the previous close was -0.06 moves. The refining margin changed by -0.33 moves over four weeks. The dollar index changed by +0.2 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1799783706665039,
+     0.3192376494407654,
+     0.5007840394973755
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.75 typical four-week moves. The futures-minus-spot spread at the previous close was -0.06 moves. The refining margin changed by -0.33 moves over four weeks. The dollar index changed by +0.2 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13485731184482574,
+     0.33993062376976013,
+     0.5252120494842529
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.75 typical four-week moves. The futures-minus-spot spread at the previous close was -0.06 moves. The refining margin changed by -0.33 moves over four weeks. The dollar index changed by +0.2 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15208376944065094,
+     0.37864965200424194,
+     0.4692665636539459
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-01-17",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.800551697899238,
+  "signal": 0.014588281512260437,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +1.43 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2284868359565735,
+     0.3402554988861084,
+     0.4312576949596405
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.43 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1949388086795807,
+     0.41215842962265015,
+     0.3929027020931244
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.43 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22512568533420563,
+     0.4033874273300171,
+     0.3714868128299713
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-01-17",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.800551697899238,
+  "signal": -0.027413020531336485,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +1.43 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by +0.19 moves over four weeks. The dollar index changed by +2.1 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.17762601375579834,
+     0.32169193029403687,
+     0.5006821155548096
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.43 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by +0.19 moves over four weeks. The dollar index changed by +2.1 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13432233035564423,
+     0.3452501893043518,
+     0.5204275250434875
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.43 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by +0.19 moves over four weeks. The dollar index changed by +2.1 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15124398469924927,
+     0.38136181235313416,
+     0.4673942029476166
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-02-18",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.207224363176627,
+  "signal": 0.012602448463439941,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -1.97 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23665136098861694,
+     0.3450271487236023,
+     0.418321430683136
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.97 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.20004619657993317,
+     0.4164377450942993,
+     0.3835160434246063
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.97 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2287667989730835,
+     0.4055512249469757,
+     0.3656819760799408
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-02-18",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.207224363176627,
+  "signal": -0.02898369232813519,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -1.97 typical four-week moves. The futures-minus-spot spread at the previous close was -0.07 moves. The refining margin changed by +1.15 moves over four weeks. The dollar index changed by -2.4 points. Oil implied volatility was 28%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18119271099567413,
+     0.3259332776069641,
+     0.49287399649620056
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.97 typical four-week moves. The futures-minus-spot spread at the previous close was -0.07 moves. The refining margin changed by +1.15 moves over four weeks. The dollar index changed by -2.4 points. Oil implied volatility was 28%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1355699747800827,
+     0.35010650753974915,
+     0.5143234729766846
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.97 typical four-week moves. The futures-minus-spot spread at the previous close was -0.07 moves. The refining margin changed by +1.15 moves over four weeks. The dollar index changed by -2.4 points. Oil implied volatility was 28%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15158630907535553,
+     0.38600170612335205,
+     0.4624119997024536
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-03-18",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.8562813366869895,
+  "signal": 0.010772893826166752,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.66 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.24271449446678162,
+     0.3414561152458191,
+     0.4158293604850769
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.66 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.20234954357147217,
+     0.4104769229888916,
+     0.38717347383499146
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.66 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23361265659332275,
+     0.3977122902870178,
+     0.36867502331733704
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-03-18",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.8562813366869895,
+  "signal": -0.030665735403696714,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.66 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.43 moves over four weeks. The dollar index changed by -3.2 points. Oil implied volatility was 31%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1843276470899582,
+     0.32654958963394165,
+     0.48912277817726135
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.66 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.43 moves over four weeks. The dollar index changed by -3.2 points. Oil implied volatility was 31%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13664665818214417,
+     0.3494589924812317,
+     0.5138943791389465
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.66 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.43 moves over four weeks. The dollar index changed by -3.2 points. Oil implied volatility was 31%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15402193367481232,
+     0.3863788843154907,
+     0.45959919691085815
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-04-15",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 8.518671443241399,
+  "signal": 0.011115928490956606,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.69 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.24227607250213623,
+     0.34158259630203247,
+     0.4161413013935089
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.69 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.20215044915676117,
+     0.4109766185283661,
+     0.38687291741371155
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.69 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23306185007095337,
+     0.3976829946041107,
+     0.3692551851272583
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-04-15",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 8.518671443241399,
+  "signal": -0.030559564630190494,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.69 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.00 moves over four weeks. The dollar index changed by -3.7 points. Oil implied volatility was 48%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18258249759674072,
+     0.32714346051216125,
+     0.4902740716934204
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.69 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.00 moves over four weeks. The dollar index changed by -3.7 points. Oil implied volatility was 48%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13466304540634155,
+     0.3500670790672302,
+     0.515269935131073
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.69 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.00 moves over four weeks. The dollar index changed by -3.7 points. Oil implied volatility was 48%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15238703787326813,
+     0.38655444979667664,
+     0.4610585570335388
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-05-14",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.354523875493124,
+  "signal": 0.011923482020696041,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.48 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2326372116804123,
+     0.3382147252559662,
+     0.4291480779647827
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.48 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1956409364938736,
+     0.4075135886669159,
+     0.39684543013572693
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.48 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22669507563114166,
+     0.39810365438461304,
+     0.3752012550830841
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-05-14",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.354523875493124,
+  "signal": -0.02889636655648553,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.48 typical four-week moves. The futures-minus-spot spread at the previous close was -0.22 moves. The refining margin changed by +0.47 moves over four weeks. The dollar index changed by +1.4 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.17908163368701935,
+     0.3192201256752014,
+     0.5016982555389404
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.48 typical four-week moves. The futures-minus-spot spread at the previous close was -0.22 moves. The refining margin changed by +0.47 moves over four weeks. The dollar index changed by +1.4 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13392779231071472,
+     0.34200116991996765,
+     0.5240710377693176
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.48 typical four-week moves. The futures-minus-spot spread at the previous close was -0.22 moves. The refining margin changed by +0.47 moves over four weeks. The dollar index changed by +1.4 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15141797065734863,
+     0.3786538243293762,
+     0.46992823481559753
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-06-12",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.044377276261645,
+  "signal": 0.011382097999254825,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.77 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23303911089897156,
+     0.3398306667804718,
+     0.42713022232055664
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.77 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19478224217891693,
+     0.40821200609207153,
+     0.39700576663017273
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.77 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2270359843969345,
+     0.3981870412826538,
+     0.3747769594192505
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-06-12",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.044377276261645,
+  "signal": -0.029727136095364926,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.77 typical four-week moves. The futures-minus-spot spread at the previous close was -0.15 moves. The refining margin changed by -0.79 moves over four weeks. The dollar index changed by -2.4 points. Oil implied volatility was 43%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.17975351214408875,
+     0.3182779848575592,
+     0.501968502998352
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.77 typical four-week moves. The futures-minus-spot spread at the previous close was -0.15 moves. The refining margin changed by -0.79 moves over four weeks. The dollar index changed by -2.4 points. Oil implied volatility was 43%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1344560980796814,
+     0.34053730964660645,
+     0.5250065922737122
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.77 typical four-week moves. The futures-minus-spot spread at the previous close was -0.15 moves. The refining margin changed by -0.79 moves over four weeks. The dollar index changed by -2.4 points. Oil implied volatility was 43%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15186642110347748,
+     0.37879353761672974,
+     0.46934011578559875
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-07-14",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 10.580900369608464,
+  "signal": 0.010730301340421078,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.07 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23001475632190704,
+     0.3443755507469177,
+     0.4256097376346588
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.07 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.192601278424263,
+     0.4122608006000519,
+     0.3951379060745239
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.07 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22462186217308044,
+     0.40514883399009705,
+     0.3702293634414673
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-07-14",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 10.580900369608464,
+  "signal": -0.029829283555348696,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.07 typical four-week moves. The futures-minus-spot spread at the previous close was -0.11 moves. The refining margin changed by +0.35 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18031100928783417,
+     0.3217022716999054,
+     0.49798670411109924
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.07 typical four-week moves. The futures-minus-spot spread at the previous close was -0.11 moves. The refining margin changed by +0.35 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13489261269569397,
+     0.34379348158836365,
+     0.5213139057159424
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.07 typical four-week moves. The futures-minus-spot spread at the previous close was -0.11 moves. The refining margin changed by +0.35 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15264387428760529,
+     0.38228699564933777,
+     0.46506911516189575
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-09-02",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 3.912389900922929,
+  "signal": 0.013924295703570067,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -1.03 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23232513666152954,
+     0.3470950126647949,
+     0.42057979106903076
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.03 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19676893949508667,
+     0.41901740431785583,
+     0.3842135965824127
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.03 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22662495076656342,
+     0.4079105257987976,
+     0.36546453833580017
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-09-02",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 3.912389900922929,
+  "signal": -0.028895621498425783,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -1.03 typical four-week moves. The futures-minus-spot spread at the previous close was -0.09 moves. The refining margin changed by +1.22 moves over four weeks. The dollar index changed by -0.9 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18132606148719788,
+     0.3290085792541504,
+     0.48966535925865173
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.03 typical four-week moves. The futures-minus-spot spread at the previous close was -0.09 moves. The refining margin changed by +1.22 moves over four weeks. The dollar index changed by -0.9 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13527272641658783,
+     0.35342106223106384,
+     0.5113061666488647
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.03 typical four-week moves. The futures-minus-spot spread at the previous close was -0.09 moves. The refining margin changed by +1.22 moves over four weeks. The dollar index changed by -0.9 points. Oil implied volatility was 33%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15216849744319916,
+     0.3893095552921295,
+     0.4585219621658325
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-09-30",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.9713807252906275,
+  "signal": 0.010011494159698486,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.02 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23665252327919006,
+     0.3478032648563385,
+     0.41554415225982666
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.02 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19652283191680908,
+     0.41669243574142456,
+     0.38678476214408875
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.02 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2277141809463501,
+     0.40647900104522705,
+     0.3658068776130676
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-09-30",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 4.9713807252906275,
+  "signal": -0.03180475036303204,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.02 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.72 moves over four weeks. The dollar index changed by +0.1 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18506991863250732,
+     0.3299939036369324,
+     0.4849361479282379
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.02 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.72 moves over four weeks. The dollar index changed by +0.1 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1357695758342743,
+     0.35238057374954224,
+     0.5118498802185059
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.02 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by -0.72 moves over four weeks. The dollar index changed by +0.1 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15301939845085144,
+     0.3888305723667145,
+     0.4581500291824341
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-10-29",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.104600608120351,
+  "signal": 0.0108833561340968,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.65 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2420184463262558,
+     0.3413723111152649,
+     0.4166091978549957
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.65 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.20192761719226837,
+     0.41043591499328613,
+     0.3876364827156067
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.65 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23292216658592224,
+     0.39766228199005127,
+     0.3694155514240265
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-10-29",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.104600608120351,
+  "signal": -0.030269920825958252,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.65 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by +0.35 moves over four weeks. The dollar index changed by +0.8 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18214592337608337,
+     0.3251812756061554,
+     0.49267280101776123
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.65 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by +0.35 moves over four weeks. The dollar index changed by +0.8 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1355503350496292,
+     0.3477585017681122,
+     0.5166911482810974
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.65 typical four-week moves. The futures-minus-spot spread at the previous close was -0.16 moves. The refining margin changed by +0.35 moves over four weeks. The dollar index changed by +0.8 points. Oil implied volatility was 37%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1523701250553131,
+     0.3847741186618805,
+     0.46285581588745117
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-11-28",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 3.380862549549888,
+  "signal": 0.01074400544166565,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.64 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.24057206511497498,
+     0.34321555495262146,
+     0.4162123203277588
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.64 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.20004688203334808,
+     0.4120540916919708,
+     0.3878990113735199
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.64 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23135906457901,
+     0.3989223837852478,
+     0.3697184920310974
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-11-28",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 3.380862549549888,
+  "signal": -0.031181643406550053,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.64 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by -0.11 moves over four weeks. The dollar index changed by +0.9 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1847105324268341,
+     0.32877567410469055,
+     0.48651379346847534
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.64 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by -0.11 moves over four weeks. The dollar index changed by +0.9 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1358599066734314,
+     0.3516203463077545,
+     0.5125197172164917
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.64 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by -0.11 moves over four weeks. The dollar index changed by +0.9 points. Oil implied volatility was 36%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1530226767063141,
+     0.3874714970588684,
+     0.4595058262348175
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-12-29",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 3.9250739181777834,
+  "signal": 0.010250786940256773,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.56 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.24136826395988464,
+     0.3419337868690491,
+     0.4166978895664215
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.56 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2010987102985382,
+     0.4105747938156128,
+     0.3883264660835266
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.56 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2324623167514801,
+     0.3992879092693329,
+     0.3682498037815094
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2025-12-29",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 3.9250739181777834,
+  "signal": -0.030099684993426024,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -0.56 typical four-week moves. The futures-minus-spot spread at the previous close was +0.04 moves. The refining margin changed by -1.66 moves over four weeks. The dollar index changed by -1.6 points. Oil implied volatility was 32%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18291257321834564,
+     0.3258512020111084,
+     0.49123626947402954
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.56 typical four-week moves. The futures-minus-spot spread at the previous close was +0.04 moves. The refining margin changed by -1.66 moves over four weeks. The dollar index changed by -1.6 points. Oil implied volatility was 32%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13580378890037537,
+     0.3487212359905243,
+     0.5154749155044556
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -0.56 typical four-week moves. The futures-minus-spot spread at the previous close was +0.04 moves. The refining margin changed by -1.66 moves over four weeks. The dollar index changed by -1.6 points. Oil implied volatility was 32%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15310102701187134,
+     0.384970098733902,
+     0.4619288742542267
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-01-28",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.177371818535931,
+  "signal": 0.014231368899345398,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22774077951908112,
+     0.34015896916389465,
+     0.43210023641586304
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1946837604045868,
+     0.4111468195915222,
+     0.394169420003891
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2251819670200348,
+     0.40382471680641174,
+     0.37099331617355347
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-01-28",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 5.177371818535931,
+  "signal": -0.02711176872253418,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves. The futures-minus-spot spread at the previous close was +0.07 moves. The refining margin changed by +1.28 moves over four weeks. The dollar index changed by -1.8 points. Oil implied volatility was 50%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.176646426320076,
+     0.32117608189582825,
+     0.5021775364875793
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves. The futures-minus-spot spread at the previous close was +0.07 moves. The refining margin changed by +1.28 moves over four weeks. The dollar index changed by -1.8 points. Oil implied volatility was 50%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13416002690792084,
+     0.34478363394737244,
+     0.5210562944412231
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.05 typical four-week moves. The futures-minus-spot spread at the previous close was +0.07 moves. The refining margin changed by +1.28 moves over four weeks. The dollar index changed by -1.8 points. Oil implied volatility was 50%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15094102919101715,
+     0.38153478503227234,
+     0.46752414107322693
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-02-26",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.1127494029413185,
+  "signal": 0.011188581585884094,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.53 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23485569655895233,
+     0.338365763425827,
+     0.42677849531173706
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.53 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19680842757225037,
+     0.4069864749908447,
+     0.3962051570415497
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.53 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22856980562210083,
+     0.3977081775665283,
+     0.37372201681137085
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-02-26",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 6.1127494029413185,
+  "signal": -0.030190572142601013,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.53 typical four-week moves. The futures-minus-spot spread at the previous close was +0.02 moves. The refining margin changed by +0.15 moves over four weeks. The dollar index changed by +1.5 points. Oil implied volatility was 59%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1791662871837616,
+     0.3172479271888733,
+     0.5035857558250427
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.53 typical four-week moves. The futures-minus-spot spread at the previous close was +0.02 moves. The refining margin changed by +0.15 moves over four weeks. The dollar index changed by +1.5 points. Oil implied volatility was 59%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13330762088298798,
+     0.33855974674224854,
+     0.5281326174736023
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.53 typical four-week moves. The futures-minus-spot spread at the previous close was +0.02 moves. The refining margin changed by +0.15 moves over four weeks. The dollar index changed by +1.5 points. Oil implied volatility was 59%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15082402527332306,
+     0.37624233961105347,
+     0.4729336202144623
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-03-26",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 23.18244560460627,
+  "signal": 0.014633069435755375,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +1.13 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22975704073905945,
+     0.3388795256614685,
+     0.43136343359947205
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.13 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19537106156349182,
+     0.41202500462532043,
+     0.3926039934158325
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.13 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22611752152442932,
+     0.4032457172870636,
+     0.3706366717815399
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-03-26",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 23.18244560460627,
+  "signal": -0.027205084760983766,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +1.13 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.96 moves over four weeks. The dollar index changed by +1.9 points. Oil implied volatility was 90%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1788996160030365,
+     0.3198203146457672,
+     0.5012800693511963
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.13 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.96 moves over four weeks. The dollar index changed by +1.9 points. Oil implied volatility was 90%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13508763909339905,
+     0.3444632887840271,
+     0.5204490423202515
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +1.13 typical four-week moves. The futures-minus-spot spread at the previous close was -0.05 moves. The refining margin changed by +0.96 moves over four weeks. The dollar index changed by +1.9 points. Oil implied volatility was 90%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15210489928722382,
+     0.3801148533821106,
+     0.4677802622318268
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-04-24",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 28.73419235904008,
+  "signal": 0.011203527450561523,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.27 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2354671061038971,
+     0.3407394587993622,
+     0.4237934947013855
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.27 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19642579555511475,
+     0.410654217004776,
+     0.39291995763778687
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.27 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.228254497051239,
+     0.400704562664032,
+     0.3710409700870514
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-04-24",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 28.73419235904008,
+  "signal": -0.02920215825239819,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.27 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by +0.24 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 79%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1794249415397644,
+     0.32008659839630127,
+     0.5004884004592896
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.27 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by +0.24 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 79%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13394716382026672,
+     0.3427709937095642,
+     0.5232818126678467
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.27 typical four-week moves. The futures-minus-spot spread at the previous close was -0.12 moves. The refining margin changed by +0.24 moves over four weeks. The dollar index changed by -0.8 points. Oil implied volatility was 79%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15148131549358368,
+     0.3796404302120209,
+     0.46887829899787903
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-05-22",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 18.61872444610538,
+  "signal": 0.010461419820785522,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23206864297389984,
+     0.34293267130851746,
+     0.4249987006187439
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19487221539020538,
+     0.4109259247779846,
+     0.3942019045352936
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.05 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22580499947071075,
+     0.4040748178958893,
+     0.37012016773223877
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-05-22",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 18.61872444610538,
+  "signal": -0.03195585310459137,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.05 typical four-week moves. The futures-minus-spot spread at the previous close was -0.21 moves. The refining margin changed by -0.27 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 74%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1793234497308731,
+     0.3215596675872803,
+     0.4991168975830078
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.05 typical four-week moves. The futures-minus-spot spread at the previous close was -0.21 moves. The refining margin changed by -0.27 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 74%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1322515457868576,
+     0.3410452902317047,
+     0.5267031192779541
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.05 typical four-week moves. The futures-minus-spot spread at the previous close was -0.21 moves. The refining margin changed by -0.27 moves over four weeks. The dollar index changed by +0.4 points. Oil implied volatility was 74%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15019536018371582,
+     0.38019853830337524,
+     0.4696061313152313
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-06-23",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 11.650869405101872,
+  "signal": 0.013485446572303772,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -1.82 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23634469509124756,
+     0.3438558876514435,
+     0.41979944705963135
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.82 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.199551522731781,
+     0.41583365201950073,
+     0.3846147954463959
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.82 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22922740876674652,
+     0.40344467759132385,
+     0.3673279285430908
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-06-23",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 11.650869405101872,
+  "signal": -0.029685174425442995,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was -1.82 typical four-week moves. The futures-minus-spot spread at the previous close was -0.35 moves. The refining margin changed by +0.02 moves over four weeks. The dollar index changed by +1.8 points. Oil implied volatility was 51%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18127745389938354,
+     0.32680922746658325,
+     0.4919133484363556
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.82 typical four-week moves. The futures-minus-spot spread at the previous close was -0.35 moves. The refining margin changed by +0.02 moves over four weeks. The dollar index changed by +1.8 points. Oil implied volatility was 51%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13396082818508148,
+     0.3503515422344208,
+     0.5156876444816589
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was -1.82 typical four-week moves. The futures-minus-spot spread at the previous close was -0.35 moves. The refining margin changed by +0.02 moves over four weeks. The dollar index changed by +1.8 points. Oil implied volatility was 51%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15095455944538116,
+     0.3853098750114441,
+     0.4637354910373688
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-07-22",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 11.083790915234438,
+  "signal": 0.011235252022743225,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.64 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23480649292469025,
+     0.3394686281681061,
+     0.42572492361068726
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.64 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1967780441045761,
+     0.40732043981552124,
+     0.39590150117874146
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.64 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.22833025455474854,
+     0.39696186780929565,
+     0.3747078776359558
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-07-22",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 11.083790915234438,
+  "signal": -0.02958492934703827,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.64 typical four-week moves. The futures-minus-spot spread at the previous close was -0.10 moves. The refining margin changed by +1.45 moves over four weeks. The dollar index changed by +0.2 points. Oil implied volatility was 64%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1794119030237198,
+     0.3176749348640442,
+     0.5029131174087524
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.64 typical four-week moves. The futures-minus-spot spread at the previous close was -0.10 moves. The refining margin changed by +1.45 moves over four weeks. The dollar index changed by +0.2 points. Oil implied volatility was 64%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13459299504756927,
+     0.3393232822418213,
+     0.5260837078094482
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.64 typical four-week moves. The futures-minus-spot spread at the previous close was -0.10 moves. The refining margin changed by +1.45 moves over four weeks. The dollar index changed by +0.2 points. Oil implied volatility was 64%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1513214111328125,
+     0.376816987991333,
+     0.4718615710735321
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-01",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 9.255965643843002,
+  "signal": 0.011115118861198425,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.55 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23620712757110596,
+     0.33651167154312134,
+     0.4272812306880951
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.55 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1984165757894516,
+     0.40499451756477356,
+     0.39658892154693604
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.55 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2299181967973709,
+     0.3960525393486023,
+     0.3740292489528656
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-01",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 9.255965643843002,
+  "signal": -0.029098883271217346,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.55 typical four-week moves. The futures-minus-spot spread at the previous close was -0.14 moves. The refining margin changed by +1.77 moves over four weeks. The dollar index changed by -0.5 points. Oil implied volatility was 45%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.17999030649662018,
+     0.31764253973960876,
+     0.5023671388626099
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.55 typical four-week moves. The futures-minus-spot spread at the previous close was -0.14 moves. The refining margin changed by +1.77 moves over four weeks. The dollar index changed by -0.5 points. Oil implied volatility was 45%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13565246760845184,
+     0.3400780260562897,
+     0.5242695212364197
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.55 typical four-week moves. The futures-minus-spot spread at the previous close was -0.14 moves. The refining margin changed by +1.77 moves over four weeks. The dollar index changed by -0.5 points. Oil implied volatility was 45%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.15285101532936096,
+     0.3783330023288727,
+     0.46881598234176636
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-30",
+  "variant": "trend_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 22.235989201955356,
+  "signal": 0.01144633193810779,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.41 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.23384402692317963,
+     0.3385605216026306,
+     0.42759546637535095
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.41 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.19642311334609985,
+     0.4077203571796417,
+     0.3958565592765808
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.41 typical four-week moves.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.2275937795639038,
+     0.3988700211048126,
+     0.37353628873825073
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-30",
+  "variant": "structured_llm",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "scale": 22.235989201955356,
+  "signal": -0.030279109875361143,
+  "prompts": [
+   {
+    "text": "The past four-week crude price change was +0.41 typical four-week moves. The futures-minus-spot spread at the previous close was -0.30 moves. The refining margin changed by -0.11 moves over four weeks. The dollar index changed by +1.9 points. Oil implied volatility was 54%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.18073560297489166,
+     0.31930842995643616,
+     0.4999558925628662
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.41 typical four-week moves. The futures-minus-spot spread at the previous close was -0.30 moves. The refining margin changed by -0.11 moves over four weeks. The dollar index changed by +1.9 points. Oil implied volatility was 54%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.13468456268310547,
+     0.3413691520690918,
+     0.5239463448524475
+    ]
+   },
+   {
+    "text": "The past four-week crude price change was +0.41 typical four-week moves. The futures-minus-spot spread at the previous close was -0.30 moves. The refining margin changed by -0.11 moves over four weeks. The dollar index changed by +1.9 points. Oil implied volatility was 54%. Rising refining margins may support demand. Futures already reflect public expectations. Weigh opposing evidence and allow unchanged when signals are weak.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+    "probabilities_ABC": [
+     0.1517183631658554,
+     0.3791987895965576,
+     0.46908292174339294
+    ]
+   }
+  ]
+ }
+]
