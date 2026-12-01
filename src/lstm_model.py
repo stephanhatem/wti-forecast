@@ -47,6 +47,29 @@ FEATURES = [
 WINDOW = 60   # trading days of history per forecast
 
 
+def add_change_features(daily: pd.DataFrame) -> pd.DataFrame:
+    """Add trailing, point-in-time features; all differences are backward-looking.
+
+    Dollar differences work even on days with negative WTI prices. This is an
+    optional experiment; the default feature set stays unchanged.
+    """
+    out = daily.copy()
+    for days in (5, 20, 60):
+        out[f"wti_change_{days}"] = out["wti"].diff(days)
+    out["wti_volatility_20"] = out["wti"].diff().rolling(20).std()
+    out["brent_wti_spread"] = out["brent"] - out["wti"]
+    for name in ("commercial_crude_stocks", "crude_production", "refinery_crude_input"):
+        out[f"{name}_change_20"] = out[name].diff(20)
+    return out
+
+
+CHANGE_FEATURES = FEATURES + [
+    "wti_change_5", "wti_change_20", "wti_change_60", "wti_volatility_20",
+    "brent_wti_spread", "commercial_crude_stocks_change_20",
+    "crude_production_change_20", "refinery_crude_input_change_20",
+]
+
+
 def make_windows(daily: pd.DataFrame, features=FEATURES, window: int = WINDOW) -> dict:
     """Turn the daily table into model inputs.
 
@@ -55,7 +78,9 @@ def make_windows(daily: pd.DataFrame, features=FEATURES, window: int = WINDOW) -
     predictions back into prices (dates, split, current price, y_std).
     """
     # Inputs may be filled from the past (never the future) to cover gaps.
-    feats = daily[list(features)].ffill()
+    # build_dataset already fills short daily gaps with an explicit limit.
+    # Do not extend stale prices indefinitely or past the source's last row.
+    feats = daily[list(features)]
     train = (daily["split"] == "train").to_numpy()
     mean, std = feats[train].mean(), feats[train].std()
     z = ((feats - mean) / std).to_numpy(dtype="float32")
