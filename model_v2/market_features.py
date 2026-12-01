@@ -6,12 +6,15 @@ from src.data import build_dataset
 from .download_markets import CACHE
 
 
-def load():
+def load(quote_calendar=False):
     d, weekly = build_dataset()
     quotes = pd.read_csv(CACHE, parse_dates=["date"]).set_index("date")
     # Remove calendar placeholders only when neither source observed a price.
     from src.data import load_futures, HORIZON
     has_trade = d.wti_raw.notna() | load_futures().notna().any(axis=1).reindex(d.index, fill_value=False)
+    if quote_calendar:
+        observed = d.wti_raw.notna() | d.yahoo_cl.notna()
+        has_trade &= (d.index < "2010-01-01") | observed
     d = d.loc[has_trade].copy()
     d["target_date"] = d.index.to_series().shift(-HORIZON)
     d["wti_target"] = d.wti_raw.shift(-HORIZON)
@@ -35,4 +38,3 @@ def load():
     for name in reports:
         x[name] = reports[name].reindex(d.index, method="ffill")
     return d, x.replace([np.inf, -np.inf], np.nan)
-

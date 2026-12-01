@@ -27,12 +27,17 @@ SPECS = [Spec("markets"), Spec("scaled", scaled=True), Spec("recent", years=5),
          Spec("recent_scaled_risk", risk=True, scaled=True, years=5)]
 
 
-def dataset():
-    d, features = load()
+def origin_data(quote_calendar=False):
+    d, features = load(quote_calendar=quote_calendar)
     risk = pd.read_csv(RISK_FILE, parse_dates=["date"]).set_index("date")
     # A fresh crude quote is required; an index observation can lag by two sessions.
     features["implied_vol"] = risk.ovx.reindex(d.index).ffill(limit=2)
     features["brent_basis"] = risk.brent_future.reindex(d.index) - d.yahoo_cl
+    return d, features
+
+
+def dataset(quote_calendar=False):
+    d, features = origin_data(quote_calendar=quote_calendar)
     # Fill previously unknown outcomes strictly AFTER the last project origin.
     official = pd.read_excel(EIA_FILE, sheet_name="Data 1", header=2, index_col=0).iloc[:, 0]
     extra = official.dropna().loc[lambda s: (s.index > d.index.max()) & (s.index <= "2026-11-24")]
@@ -49,7 +54,7 @@ def scale(features):
     return (np.sqrt(HORIZON) * features.vol).clip(lower=1)
 
 
-def fit_predict(d, x, spec, cutoff, dates):
+def fit_predict(d, x, spec, cutoff, dates, export=None):
     cols = ENERGY + (["implied_vol", "brent_basis"] if spec.risk else [])
     train = d.usable & (d.target_date < cutoff) & x[cols].notna().all(axis=1)
     if spec.years:
@@ -61,6 +66,10 @@ def fit_predict(d, x, spec, cutoff, dates):
     scaler = RobustScaler().fit(design)
     reg = HuberRegressor(alpha=len(design)*.03, max_iter=250)
     reg.fit(scaler.transform(design).clip(-5, 5), (target / size)[valid])
+    if export is not None:
+        export.update(columns=cols, center=scaler.center_.tolist(), scale=scaler.scale_.tolist(),
+                      coef=reg.coef_.tolist(), intercept=float(reg.intercept_), scaled=spec.scaled,
+                      cutoff=str(cutoff.date()), training_rows=len(design))
     prediction = pd.Series(np.nan, index=dates)
     ready = x.loc[dates, cols].dropna()
     if len(ready):

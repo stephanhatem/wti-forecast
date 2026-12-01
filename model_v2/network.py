@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-from .refine import dataset
+from .refine import dataset, origin_data
 from .sequence_study import COLS, HORIZONS, SEEDS, Network, run_fold
 from .walk_forward import OUT
 
@@ -68,7 +68,7 @@ def main():
     parser.add_argument("--date", help="as-of forecast date (default: last project origin)")
     args = parser.parse_args()
     torch.set_num_threads(1)
-    d, x = dataset()
+    d, x = dataset() if args.train else origin_data()
     if args.train:
         research = train(d, x, pd.Timestamp("2024-01-01"), ARTIFACT)
         research.rename(columns=lambda n: f"forecast_{n}d").to_csv(OUT / "network_forecasts.csv")
