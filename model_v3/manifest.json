@@ -1,0 +1,34 @@
+{
+  "python": "3.13.14",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "torch": "2.15.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "xlrd": "2.0.2",
+    "yfinance": "1.8.0",
+    "requests": "2.34.2",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2"
+  },
+  "language_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "revision": "4873f67095301d304753fae05bc09ec766634e50",
+  "sha256": {
+    "model_v3/origin_snapshot.csv": "b495eeafba037ae80ba4814beb285d51a95558d1f42b9c71127aa203ce077e31",
+    "model_v3/quote_inputs.csv": "364e085bb871a13d000e8ea8d22814f5d229165f968e18c206c6d5ef47a70106",
+    "model_v3/extension_inputs.csv": "bf1b04ccf1592bc52590835bf08473c90c2b1e86e385a1c212e12ad4e9e51bbf",
+    "data/raw/v3_macro.csv": "d1d1d97a02da93e8a47bf137c671f3329562feaffe656719e59ca6e823cc9087",
+    "data/raw/yahoo_energy_markets.csv": "dc54bc9c48a1478c5298c29358762955f31c7116430dac8480b131fc582f7bcc",
+    "data/raw/yahoo_oil_risk.csv": "7d121e823f4ad0e87184516e8665b80c57d8fd1851c4f157a7785a77b2f62336",
+    "data/raw/yahoo_cl_futures.csv": "8220ef9a8ab7767d98781fef7790879886f5f1da4ed1ed33e74cedf04a40229f",
+    "data/raw/eia_wti_reference.xls": "14ad9c3f78c0c82e5e03d78e721e3ab41cce62e18f9ead745bfbdfbb598b9309",
+    "data/raw/4873f67095301d304753fae05bc09ec766634e50/config.json": "224f72354f10d617a359cc82ad15a3c96e866b9b2ffadb81997eeea9e88e22ee",
+    "data/raw/4873f67095301d304753fae05bc09ec766634e50/model.safetensors": "e6bffe7435d7ddc10fd3b9a9efd429dafbacb1cb17015fb5562664e7532bf86e",
+    "data/raw/4873f67095301d304753fae05bc09ec766634e50/tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+    "data/raw/4873f67095301d304753fae05bc09ec766634e50/tokenizer_config.json": "a27f638bd2831f5c3dea654a75838930f2b11fbe550c4d4e1d5d7bd07157b2ee"
+  }
+}

@@ -1,4 +1,4 @@
-﻿"""Rebuild the WTI comparison tables and charts offline from saved predictions.
+"""Rebuild the WTI comparison tables and charts offline from saved predictions.
 
 python results.py --train refits the v3 quant models from the downloaded sources.
 python results.py --llm reruns the pinned local checkpoint (see README for setup).
@@ -45,7 +45,7 @@ def main():
     parser.add_argument("--train",action="store_true")
     parser.add_argument("--llm",action="store_true")
     args = parser.parse_args()
-    modules = (["train","ensemble","quotes_only"] if args.train else []) + (["llm"] if args.llm else [])
+    modules = (["train","ensemble","quotes_only"] if args.train else []) + (["llm","llm_control"] if args.llm else [])
     for mod in modules:
         subprocess.run([sys.executable,"-m","model_v3."+mod],check=True,cwd=ROOT)
     from model_v3.diagnostics import main as diagnostics
@@ -55,6 +55,10 @@ def main():
     f["adaptive"] = read(OUT,"ensemble.csv").adaptive
     f["quotes_only"] = read(OUT,"quote_forecasts.csv").quotes_only
     f["persistence"] = f.wti_raw
+    reference = read(V2,"selected_forecasts.csv")
+    np.testing.assert_allclose(f.loc[reference.index,"wti_target"],reference.actual)
+    np.testing.assert_allclose(f.loc[reference.index,"market"],reference.market)
+    assert pd.to_datetime(f.loc[reference.index,"target_date"]).equals(pd.to_datetime(reference.target_date))
     prior = read(V2,"prior_extended.csv")
     f = f.join(prior)
     f["v2_risk"] = read(V2,"selected_forecasts.csv").forecast
@@ -64,6 +68,7 @@ def main():
     f["original_llm"] = pd.Series({pd.Timestamp(r["date"]):r["forecast"] for r in old})
     local = read(OUT,"llm_forecasts.csv")
     f = f.join(local[["trend_llm","structured_llm"]])
+    f = f.join(read(OUT,"llm_control.csv"))
     f["hybrid"] = .5*f.structured_llm + .5*f.full
     f["original_hybrid"] = .5*f.original_llm + .5*f.full
     f["post_release"] = f.index > pd.Timestamp("2024-11-05")
@@ -98,6 +103,9 @@ def main():
         for name in ab[1:]:
             diff = (a[name]-a.wti_target).abs()-(a.full-a.wti_target).abs()
             importance.append(dict(period=period,variant=name,n=len(a),MAE_change=diff.mean()))
+    extension = read(OUT,"extension.csv")
+    extension["persistence"] = extension.wti_raw
+    rows += score(extension,["market","persistence","quotes_only"],"extension_5")
     metrics = pd.DataFrame(rows)
     metrics.to_csv(OUT/"comparison.csv",index=False)
     pd.DataFrame(groups).to_csv(OUT/"regimes.csv",index=False)
@@ -107,7 +115,7 @@ def main():
     for label,mask,include_old in [("original_20",f.original_llm.notna(),True),
                     ("post_release_val",f.post_release & f.split.eq("val"),True),
                     ("post_release_test",f.split.eq("test"),False),("post_release_live",f.split.eq("live"),False)]:
-        names = quant+["trend_llm","structured_llm","hybrid"]
+        names = quant+["trend_llm","structured_llm","hybrid","neutral_llm","debiased_llm"]
         if include_old:
             names += ["original_llm","original_hybrid"]
         rows += score(f.loc[mask & f.structured_llm.notna()],names,label)
@@ -123,11 +131,14 @@ def main():
     fig,axes = plt.subplots(1,2,figsize=(12,5),layout="constrained")
     plot.loc[["original_lstm","change_lstm","v2_network","v2_risk","full","adaptive"],
              ["val","test","live"]].plot.barh(ax=axes[0],color=["#9aabba","#006e83","#ce8440"])
+    axes[0].set_yticks(range(6),["Original LSTM","Change-feature LSTM","v2 multi-horizon LSTM","v2 risk regression","v3 ridge regression","v3 adaptive ensemble"])
     axes[0].axvline(0,color="black",lw=.7)
     axes[0].set(xlabel="Reduction in MAE vs futures ($/barrel)",ylabel="",title="Quantitative models · shared dates")
     lp = lm.pivot(index="model",columns="period",values="gain_vs_market")
-    lp.loc[["original_llm","trend_llm","structured_llm","full","hybrid"],
+    lp.loc[["original_llm","original_hybrid","trend_llm","structured_llm","full","hybrid"],
            ["original_20","post_release_test"]].plot.barh(ax=axes[1],color=["#9aabba","#006e83"])
+    axes[1].set_yticks(range(6),["Original LLM","Original LLM + ridge","Trend prompt","Structured prompt","Ridge regression","Structured LLM + ridge"])
+    axes[1].legend(["Original dates (20)","Post-release test (12)"],fontsize=8)
     axes[1].axvline(0,color="black",lw=.7)
     axes[1].set(xlabel="Reduction in MAE vs futures ($/barrel)",ylabel="",title="Language model experiments · sampled dates")
     fig.savefig(OUT/"comparison.png",dpi=165)
@@ -142,5 +153,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-

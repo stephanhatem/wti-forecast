@@ -8,17 +8,19 @@ from .train import OUT
 
 def apply(state, f):
     # Start from futures. A convex blend also permits persistence and nonlinear signals.
-    corrections = f[["wti_raw","full","direction"]].sub(f.market,axis=0)
+    corrections = f[["prior_spot","full","direction"]].sub(f.market,axis=0)
     return f.market + corrections.to_numpy() @ state["weights"] + state["offset"]
 
 
 def main():
     f = pd.read_csv(OUT/"forecasts.csv",index_col="date",parse_dates=["date","target_date"])
+    snapshot = pd.read_csv(OUT/"origin_snapshot.csv",index_col="date",parse_dates=["date"])
+    f["prior_spot"] = snapshot.wti_raw.ffill(limit=2).shift(1)
     parts,states = [],{}
     for month, batch in f.loc["2017":].groupby(f.loc["2017":].index.to_period("M")):
         cutoff = batch.index.min()
-        past = f.loc[f.target_date.lt(cutoff)].dropna(subset=["wti_raw","market","full","direction","wti_target"]).tail(756)
-        z = past[["wti_raw","full","direction"]].sub(past.market,axis=0).to_numpy()
+        past = f.loc[f.target_date.lt(cutoff-pd.Timedelta(days=14))].dropna(subset=["prior_spot","market","full","direction","wti_target"]).tail(756)
+        z = past[["prior_spot","full","direction"]].sub(past.market,axis=0).to_numpy()
         y = (past.wti_target-past.market).to_numpy()
         # Stabilize offset and weights given that successive 20-day labels overlap.
         def loss(b):

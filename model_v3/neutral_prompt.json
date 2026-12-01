@@ -1,0 +1,29 @@
+{
+ "signal": 7.255375385284424e-05,
+ "prompts": [
+  {
+   "text": "No additional market information is supplied. Futures reflect public expectations.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. lower\nB. unchanged\nC. higher\nChoose the most likely answer. Reply with one letter.",
+   "probabilities_ABC": [
+    0.2353680431842804,
+    0.3920513689517975,
+    0.37258055806159973
+   ]
+  },
+  {
+   "text": "No additional market information is supplied. Futures reflect public expectations.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. unchanged\nB. higher\nC. lower\nChoose the most likely answer. Reply with one letter.",
+   "probabilities_ABC": [
+    0.18697844445705414,
+    0.4583382308483124,
+    0.35468336939811707
+   ]
+  },
+  {
+   "text": "No additional market information is supplied. Futures reflect public expectations.\nIn 20 trading sessions will the crude spot price be lower, unchanged, or higher relative to today's futures quote?\nA. higher\nB. lower\nC. unchanged\nChoose the most likely answer. Reply with one letter.",
+   "probabilities_ABC": [
+    0.2156400829553604,
+    0.45628979802131653,
+    0.32807013392448425
+   ]
+  }
+ ]
+}
