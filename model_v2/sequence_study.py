@@ -31,7 +31,7 @@ class Network(nn.Module):
         return self.head(self.encoder(x)[0][:, -1])
 
 
-def run_fold(d, features, cutoff, rows, epochs=20):
+def run_fold(d, features, cutoff, rows, epochs=20, export=None):
     x = features[COLS].ffill(limit=2)
     valid = x.notna().all(axis=1).rolling(60).sum().eq(60)
     labels = pd.DataFrame({h: d.wti_raw.shift(-h) - d.yahoo_cl for h in HORIZONS})
@@ -49,8 +49,14 @@ def run_fold(d, features, cutoff, rows, epochs=20):
     sigma = labels.loc[eligible].abs().median().clip(lower=1)
     normalized = (labels.iloc[train] / sigma).clip(-8, 8)
     forecasts = pd.DataFrame(index=d.index[rows])
-    for name, horizons in [("single", [20]), ("multi", list(HORIZONS))]:
-        y = torch.from_numpy(normalized[horizons].to_numpy(dtype="float32"))
+    tasks = [("multi", list(HORIZONS))] if export is not None else [("single", [20]), ("multi", list(HORIZONS))]
+    if export is not None:
+        export.update(center=scaler.center_, scale=scaler.scale_, target_scale=sigma.to_numpy(),
+                      columns=np.array(COLS), horizons=np.array(HORIZONS), seeds=np.array(SEEDS),
+                      cutoff=np.array(str(cutoff.date())), last_label=np.array(str(d.loc[eligible, "target_date"].max().date())),
+                      train_rows=np.array(len(train)))
+    for name, horizons in tasks:
+        y = torch.from_numpy(normalized[horizons].to_numpy(dtype="float32", copy=True))
         for seed in SEEDS:
             torch.manual_seed(seed)
             model = Network(len(horizons))
@@ -67,6 +73,9 @@ def run_fold(d, features, cutoff, rows, epochs=20):
                         change = model(check_x)[:, -1].numpy() * sigma[20]
                     forecasts.loc[d.index[origins], f"{name}_{epoch}_{seed}"] = (
                         d.yahoo_cl.iloc[origins] + change)
+            if export is not None:
+                for key, value in model.state_dict().items():
+                    export[f"{seed}/{key}"] = value.detach().numpy().copy()
     return forecasts
 
 
@@ -93,3 +102,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
