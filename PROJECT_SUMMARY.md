@@ -1,6 +1,6 @@
 ﻿# WTI forecasting project change summary
 
-Research through commit `3646f1b` on December 1, 2026.
+Research through the model_v4 uncertainty and regime study on December 1, 2026. The previous v3 research snapshot is commit `3646f1b`.
 
 The project asks whether a model can predict the Cushing WTI spot price 20 trading sessions ahead more accurately than today's spot price or crude oil futures. The original submission compared an LSTM and an LLM. Later work filled a gap in the futures benchmark, trained new quantitative models, tested the LLM with a historical checkpoint, and made the results reproducible offline. Several models improved on the original LSTM in the test period. Futures remained the choice of the predeclared v3 selection rule.
 
@@ -15,6 +15,29 @@ The project asks whether a model can predict the Cushing WTI spot price 20 tradi
 | v3 quantitative research | Added copper, Treasury yield changes and equity volatility. Tested smaller futures corrections, extra weight on large misses, a direction classifier, a monthly adaptive ensemble and a quote-only regression. Added feature-group ablations and individual-variable importance checks. | Futures won the 2015–2019 development folds at $3.96 mean annual MAE versus $4.03 for the best learned candidate. Corrections helped on the 2020–2023 audit and some later periods. No feature group improved every split. [v3 research](model_v3/RESEARCH.md) |
 | v3 LLM experiments | Used a pinned November 2024 SmolLM2 checkpoint locally. Compared trend and structured market prompts against the same futures anchor, rotated answer positions, tested hybrids, and ran a neutral-prompt control. Saved all prompts and scores. | The original GPT blend looked promising on 20 dates. The structured local LLM reduced the quantitative model's accuracy on the 12 sampled test dates after the local checkpoint was published. |
 
+## Latest stage: forecasting risk, magnitude and news
+
+The v4 study preserved the earlier point-forecast benchmarks and examined what a model can say about the range of outcomes around the futures quote. For frozen fits, only labels observed more than 14 calendar days before January 2024 entered training. The largest test-period failure was the upside magnitude: when spot settled above futures, the two-part model predicted a $6.26 average upside against $9.84 realized. Its expected frequency of upside outcomes was 59.5%, close to the observed 57.2%.
+
+| Test result (229 shared origins) | Futures or historical baseline | v4 result |
+|---|---:|---:|
+| Point MAE | Futures $8.40 | Sign with fixed sizes $8.27; sign with predicted sizes $8.48 |
+| Signed price bias | Futures −$2.87 | Sign with predicted sizes −$1.44 |
+| 80% interval coverage | Fixed dollar errors 67% | Frozen volatility-scaled errors 80% |
+| Mean interval width | Fixed dollar errors $15.82 | Frozen volatility-scaled errors $28.09 |
+| Brier loss for a spot move of at least $10 | Historical frequency 0.238 | Rolling implied-move estimate 0.202 |
+
+The rule learned from earlier years kept futures in ordinary volatility and applied the model only under stress. Its gain changed sign across periods. High volatility more consistently indicated the need for a wider interval than a directional adjustment. In the expanded local LLM evaluation, 90 origins postdated the checkpoint. On the 46 sampled test dates, adding strictly earlier EIA headlines improved the fundamentals prompt by $0.012/barrel. Most of the apparent hybrid benefit could be reproduced by blending the quantitative forecast with unchanged futures.
+
+The [v4 study](model_v4/README.md) documents the models, source-dated analyses of shock episodes, uncertainty and replay commands. [Risk comparison](model_v4/risk_scores.png) · [Forecast interval chart](model_v4/test_intervals.png) · [Point scores by volatility regime](model_v4/point_scores.csv) · [LLM results](model_v4/language_scores.csv)
+
+### Current progress and remaining work
+
+- The direction and magnitude models, quantile forecasts, volatility-dependent intervals and large-move probabilities have been trained and saved. Replaying the saved parameters reproduced 2,837 forecast rows. The 90-origin LLM experiment and its dated headline references are saved as well.
+- On the 46 sampled test dates, futures MAE was $8.31, the market-information LLM prompt was $8.30, and the headline prompt was $8.29. The headline improvement was small relative to its uncertainty.
+- The 2026-02-12 forecast missed an exceptional rise. EIA linked the later price jump to military action and disrupted shipping through the Strait of Hormuz. This is a retrospective explanation of an event that occurred after the forecast origin, rather than information available to that forecast.
+- The v4 research files and this update are currently uncommitted. The frozen and rolling interval comparison was motivated by observed results, and the validation and test periods have been examined repeatedly. The next meaningful assessment requires a fresh prospective period with timestamped inputs and fixed model choices.
+
 ## Results on matching dates
 
 Mean absolute error in dollars per barrel. Lower is better. Each column uses the same origins and realized targets for every model shown.
@@ -24,12 +47,15 @@ Mean absolute error in dollars per barrel. Lower is better. Each column uses the
 | Today's spot price | 4.06 | 8.77 | 7.96 |
 | Yahoo futures | 3.98 | 8.40 | 8.36 |
 | Original LSTM | 3.95 | 9.11 | 8.16 |
-| LSTM with change features | **3.93** | 8.68 | **7.87** |
+| LSTM with change features | **3.93** | 8.68 | 7.87 |
 | First futures correction | 4.02 | 8.33 | 8.88 |
 | v2 multi-horizon LSTM | 4.48 | 8.35 | 8.96 |
 | v2 risk regression | 4.15 | **8.25** | 8.32 |
 | v3 full regression | 4.10 | 8.32 | 8.12 |
 | v3 quote-only regression | 3.99 | 8.36 | 7.91 |
+| v4 direction with historical side sizes | 4.02 | 8.27 | 8.09 |
+| v4 direction with predicted side sizes | 4.04 | 8.48 | 7.76 |
+| v4 fitted distribution median | 4.05 | 8.42 | **7.66** |
 
 **The hardest problem was the size of unexpected moves.** For the February 12, 2026 origin, the v3 full regression forecast a $0.04 increase, futures implied a $0.24 decrease, and spot rose $35.40. On test, the regression got direction right on 66.7% of its calls but underpredicted by $2.88 on average. Its $0.08 MAE advantage over futures had a 95% block-bootstrap interval spanning a $0.28 disadvantage to a $0.42 advantage. [All scores](model_v3/comparison.csv) · [Largest misses](model_v3/largest_errors.csv) · [Comparison chart](model_v3/comparison.png)
 
@@ -52,6 +78,9 @@ python results.py                                  # Rebuild the main tables and
 python results.py --train                          # Refit and verify the v3 quantitative models
 python -m model_v3.predict --date 2026-10-20       # Load saved v3 parameters for one origin
 python -m model_v2.network --date 2026-10-20       # Load the trained multi-horizon LSTM
+python -m model_v4.study --replay                  # Reproduce saved v4 forecasts
+python -m model_v4.predict --date 2026-02-12       # Load saved v4 forecasts for one origin
+python -m model_v4.report                          # Rebuild v4 score tables and charts
 ~~~
 
 To rerun the local language experiment, download the pinned checkpoint with `python -m model_v3.sources --llm`, then run `python results.py --llm`. The [original notebook](notebooks/demo.ipynb), [v2 results](model_v2/benchmark.csv), [v3 evaluation protocol](model_v3/protocol.md) and [source and environment manifest](model_v3/manifest.json) are retained for comparison.

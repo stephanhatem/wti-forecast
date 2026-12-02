@@ -1,0 +1,2 @@
+-r ../model_v3/requirements.txt
+beautifulsoup4
