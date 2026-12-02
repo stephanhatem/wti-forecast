@@ -1,0 +1,19 @@
+period,n,model,mae
+Validation,395,Spot,4.059493670886076
+Validation,395,Futures,3.981417648101266
+Validation,395,Original LSTM,3.952747216801478
+Validation,395,Change LSTM,3.929440168822384
+Validation,395,v2 risk regression,4.15196201376605
+Validation,395,v2 multi-horizon LSTM,4.475577527064247
+Validation,395,v3 ridge,4.099855063779964
+Validation,395,v4 direction + size,4.038711861393432
+Validation,395,v5 physical*,4.080906436150346
+Test,229,Spot,8.772227074235808
+Test,229,Futures,8.395764126637555
+Test,229,Original LSTM,9.105672093874505
+Test,229,Change LSTM,8.681517506175751
+Test,229,v2 risk regression,8.249416983401254
+Test,229,v2 multi-horizon LSTM,8.352053688386228
+Test,229,v3 ridge,8.31539163327755
+Test,229,v4 direction + size,8.48226625637338
+Test,229,v5 physical*,7.855274348240746
