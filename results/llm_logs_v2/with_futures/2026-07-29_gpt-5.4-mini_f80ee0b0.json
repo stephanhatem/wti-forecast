@@ -1,0 +1,15 @@
+{
+ "date": "2026-07-29",
+ "condition": "with_futures",
+ "model": "gpt-5.4-mini",
+ "effort": "low",
+ "asked_at": "2026-12-02T03:47:36+00:00",
+ "forecast": 83.0,
+ "low90": 74.0,
+ "high90": 93.0,
+ "reason": "Spot is above the front-month futures price but recent stock draws and high refinery runs support prices, so a mild pullback toward the low-80s is most likely.",
+ "input_tokens": 1296,
+ "output_tokens": 307,
+ "instructions": "You are a commodity market analyst. You forecast the WTI crude oil spot price at Cushing, Oklahoma, in US dollars per barrel. Use only the data you are given. Along with your point forecast, give a 90% prediction interval: a range you believe has a 90% chance of containing the actual price.",
+ "prompt": "Day 0 is today. Recent market data is below, oldest first.\n\nDaily spot prices ($/barrel), last 60 trading days:\nday,WTI,Brent\n-59,109.76,118.26\n-58,105.66,114.51\n-57,98.75,103.70\n-56,98.38,101.82\n-55,98.87,103.48\n-54,101.56,106.11\n-53,105.78,111.37\n-52,104.52,110.28\n-51,104.66,110.91\n-50,108.99,113.96\n-49,112.25,116.73\n-48,112.09,114.64\n-47,101.69,108.93\n-46,100.20,105.84\n-45,100.35,106.90\n-44,97.63,102.75\n-43,92.35,97.11\n-42,92.65,95.47\n-41,91.16,92.88\n-40,95.96,98.29\n-39,97.47,98.49\n-38,99.76,101.69\n-37,96.83,98.98\n-36,94.32,97.29\n-35,95.00,97.46\n-34,91.90,94.15\n-33,93.68,95.73\n-32,91.58,92.84\n-31,88.62,88.64\n-30,84.65,84.36\n-29,79.80,80.50\n-28,80.65,80.33\n-27,80.35,79.35\n-26,78.94,76.49\n-25,74.62,75.69\n-24,71.42,72.09\n-23,72.67,73.74\n-22,70.30,70.16\n-21,71.87,71.59\n-20,70.56,70.46\n-19,69.74,69.24\n-18,69.73,68.53\n-17,69.60,69.56\n-16,71.53,71.78\n-15,74.56,76.50\n-14,73.15,74.46\n-13,72.45,74.34\n-12,79.20,81.62\n-11,80.44,83.69\n-10,80.73,83.08\n-9,80.03,81.23\n-8,83.43,85.01\n-7,84.38,86.99\n-6,86.04,93.85\n-5,87.66,94.12\n-4,93.08,105.32\n-3,91.74,100.31\n-2,84.25,91.82\n-1,80.91,85.51\n0,86.08,91.95\n\nWeekly U.S. EIA reports, the last 12 released as of today:\nreport,crude production (thousand b/d),refinery crude input (thousand b/d),refinery utilization (%),commercial crude stocks (thousand barrels),crude net imports (thousand b/d)\n-11,13710.0,16399.0,91.7,452876.0,409.0\n-10,13702.0,16319.0,91.6,445013.0,412.0\n-9,13715.0,16971.0,94.5,441686.0,772.0\n-8,13707.0,16881.0,94.7,433712.0,523.0\n-7,13799.0,16962.0,95.3,426485.0,1048.0\n-6,13806.0,17192.0,96.7,418222.0,807.0\n-5,13819.0,17111.0,96.1,412134.0,901.0\n-4,13810.0,17196.0,96.6,408359.0,1271.0\n-3,13860.0,17024.0,95.8,411357.0,2367.0\n-2,13861.0,17123.0,96.2,409665.0,1968.0\n-1,13798.0,17065.0,96.1,411675.0,2453.0\n0,13796.0,17336.0,97.2,404508.0,2216.0\n\nToday's front-month NYMEX WTI crude oil futures price (rolling contract close): 84.46 $/barrel\n\nForecast the WTI spot price 20 trading days from today (about four weeks ahead). Give your point forecast and a 90% prediction interval."
+}
