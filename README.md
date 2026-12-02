@@ -69,3 +69,9 @@ MAE is in dollars per barrel. Dates and observed targets match across each colum
 - [Forecast comparison chart](model_v3/comparison.png), [full metrics](model_v3/comparison.csv), [matched LLM scores](model_v3/llm_scores.csv)
 - [Group ablations](model_v3/ablations.csv), [variable importance](model_v3/variable_importance.csv), [market regimes](model_v3/regimes.csv), [largest misses](model_v3/largest_errors.csv)
 - [Original notebook](notebooks/demo.ipynb) and [previous model experiments](model_v2/README.md)
+
+## Final research package and prospective evaluation
+
+The latest physical-market, structured-headline and tail-risk findings are documented in [model_v5/README.md](model_v5/README.md). Run `python results.py` to rebuild the principal v3, v4 and v5 tables and figures from saved predictions. The frozen point forecast is the Yahoo CL=F quote, with the v4 implied-volatility-scaled interval as an exploratory uncertainty overlay. The [selection protocol](model_v5/PROTOCOL.md) distinguishes retrospective evaluation from future recorded forecasts.
+
+The physical-feature experiment currently relies on potentially revised EIA data. EIA archive access was denied during collection, so the first-release physical replication is incomplete. No prospective performance is reported. The prospective commands, data requirements and calendar limitations are described in the v5 research package.

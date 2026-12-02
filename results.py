@@ -149,6 +149,9 @@ def main():
     print(lm[lm.model.isin(["original_llm","trend_llm","structured_llm","full","hybrid","market"])].pivot(
         index="model",columns="period",values="MAE").round(3))
     print("Original LLM trend correlation:",round(tracking.previous_move.corr(tracking.predicted_move),3))
+    # Rebuild the later risk and physical research from saved forecasts, offline.
+    for module in ("model_v4.report", "model_v5.analysis", "model_v5.report"):
+        subprocess.run([sys.executable,"-m",module],check=True,cwd=ROOT)
 
 
 if __name__ == "__main__":

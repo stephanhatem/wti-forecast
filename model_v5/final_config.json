@@ -1,0 +1,14 @@
+{
+  "point": "Yahoo CL=F close",
+  "selection": "v3 development selected market",
+  "status": "conditional: v5 first-release EIA comparison unavailable",
+  "interval": "v4 frozen implied volatility scaled empirical 80%",
+  "interval_quantiles": [
+    -1.1726880228897947,
+    0.1032197446378026,
+    1.1546650532071276
+  ],
+  "interval_last_label": "2023-12-15",
+  "interval_state_sha256": "ac715b32be3079f08428936c38d30ec11f12dc3bf97da3f7dccfa8d76ff48d9e",
+  "prospective_claims": "none; forecasts must be recorded before outcome"
+}
