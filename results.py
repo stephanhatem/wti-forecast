@@ -3,7 +3,7 @@
 Usage (from the repository root):
     python results.py
 
-Reads the saved experiment outputs in model_v2/ (no downloads, training, or API
+Reads the saved experiment outputs in model_v2/ and results/ (no downloads, training, or API
 keys needed). All errors are in US dollars per barrel of WTI spot crude.
 To regenerate the CSVs from scratch, see model_v2/README.md.
 """
@@ -81,6 +81,40 @@ def main():
     pe["model"] = pe.model.map(NAMES)
     pe["reference"] = pe.reference.map(NAMES)
     print(pe[["split", "model", "reference", "n", "difference", "lo95", "hi95"]].to_string(index=False))
+
+
+    llm_dir = ROOT / "results"
+    if not (llm_dir / "llm_test_scores.csv").exists():
+        print("\n(LLM test-set results not generated yet: run  python -m src.llm_test)")
+        return
+    names = {**NAMES, "llm_with_futures": "LLM, shown futures price",
+             "llm_no_futures": "LLM, no futures price"}
+
+    header("7. LLM on the test and follow-up periods (matched origins, 20-day horizon)")
+    sc = pd.read_csv(llm_dir / "llm_test_scores.csv")
+    for split in ("test", "live"):
+        s = sc[sc.split == split].copy()
+        s["model"] = s.model.map(names)
+        s["direction"] = (s.direction * 100).map(lambda v: "" if pd.isna(v) else f"{v:.1f}%")
+        s = s.sort_values("MAE")[["model", "n", "MAE", "RMSE", "bias", "direction"]]
+        s.columns = ["Model", "Origins", "MAE", "RMSE", "Mean signed error", "Direction acc."]
+        print(f"\n{SPLITS[split]}")
+        print(s.to_string(index=False))
+
+    header("8. LLM 90% prediction intervals: coverage (nominal 0.90) and width")
+    iv = pd.read_csv(llm_dir / "llm_test_intervals.csv")
+    iv["coverage90"] = (iv.coverage90 * 100).map(lambda v: f"{v:.1f}%")
+    print(iv.to_string(index=False))
+
+    header("9. LLM sensitivity to being shown the futures price")
+    se = pd.read_csv(llm_dir / "llm_test_sensitivity.csv").set_index("split").T
+    print(se.to_string())
+
+    header("10. Paired |error| difference, LLM minus reference (negative = LLM better)")
+    pr = pd.read_csv(llm_dir / "llm_test_paired.csv")
+    pr["model"] = pr.model.map(names)
+    pr["reference"] = pr.reference.map(names)
+    print(pr.to_string(index=False))
 
 
 if __name__ == "__main__":
