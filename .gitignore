@@ -29,3 +29,7 @@ Thumbs.db
 .Rhistory
 .RData
 .Rproj.user/
+
+# Reference papers and duplicate browser downloads
+Kilian.pdf
+data/* (*).xls

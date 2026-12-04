@@ -1,4 +1,7 @@
-"""Rebuild the WTI comparison tables and charts offline from saved predictions.
+"""Print the project's core numerical results and rebuild the comparison tables and charts.
+
+python results.py           prints the core benchmark (sections 1-10), then the v3-v5
+                            research extensions (sections 11-13). Offline, ~15 seconds.
 
 python results.py --train refits the v3 quant models from the downloaded sources.
 python results.py --llm reruns the pinned local checkpoint (see README for setup).
@@ -16,6 +19,14 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
+pd.set_option("display.width", 200)
+pd.set_option("display.max_columns", 50)
+
+
+def header(text):
+    print("\n" + "=" * len(text))
+    print(text)
+    print("=" * len(text))
 V2, OUT = ROOT/"model_v2", ROOT/"model_v3"
 
 
@@ -143,17 +154,22 @@ def main():
     axes[1].set(xlabel="Reduction in MAE vs futures ($/barrel)",ylabel="",title="Language model experiments · sampled dates")
     fig.savefig(OUT/"comparison.png",dpi=165)
     plt.close(fig)
+    header("11. Research extension v3: ridge and adaptive ensemble vs. futures (MAE, $/barrel)")
     print("Selected model:",json.loads((OUT/"weights.json").read_text())["winner"])
     print(metrics[metrics.model.isin(["persistence","market","full","adaptive","original_lstm"]) &
                   metrics.period.isin(["val","test","live"])].pivot(index="model",columns="period",values="MAE").round(3))
+    header("12. Language-model prompt experiments on sampled dates (MAE, $/barrel)")
     print(lm[lm.model.isin(["original_llm","trend_llm","structured_llm","full","hybrid","market"])].pivot(
         index="model",columns="period",values="MAE").round(3))
     print("Original LLM trend correlation:",round(tracking.previous_move.corr(tracking.predicted_move),3))
     # Rebuild the later risk and physical research from saved forecasts, offline.
+    header("13. Research extensions v4-v5: physical-market and structured-news features (MAE, $/barrel)")
+    sys.stdout.flush()
     for module in ("model_v4.report", "model_v5.analysis", "model_v5.report"):
         subprocess.run([sys.executable,"-m",module],check=True,cwd=ROOT)
 
 
 if __name__ == "__main__":
-    main()
+    # Core benchmark first (sections 1-10), then the research extensions (11-13).
     subprocess.run([sys.executable, str(ROOT / "benchmark_results.py")], check=True)
+    main()

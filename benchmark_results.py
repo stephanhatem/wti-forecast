@@ -1,7 +1,7 @@
 """Print the core numerical results of the COMP 345 WTI forecasting project.
 
-Usage (from the repository root):
-    python results.py
+Called by results.py (run that from the repository root); can also be run directly:
+    python benchmark_results.py
 
 Reads the saved experiment outputs in model_v2/ and results/ (no downloads, training, or API
 keys needed). All errors are in US dollars per barrel of WTI spot crude.
