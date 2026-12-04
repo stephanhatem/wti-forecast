@@ -41,8 +41,10 @@ command installs everything (including PyTorch).
 python results.py
 ~~~
 
-This takes about 15 seconds and prints 13 labeled tables to the terminal (all errors are
-in US dollars per barrel):
+This takes about 15 seconds and prints labeled tables to the terminal (all errors are
+in US dollars per barrel). Right after section 10 it prints every table of the final
+written report under headings `REPORT TABLE 4` to `REPORT TABLE 9` (plus the
+`REPORT FIGURE 4` bootstrap intervals), read directly from the committed prediction files:
 
 | Sections | What they show |
 |---|---|
@@ -52,6 +54,7 @@ in US dollars per barrel):
 | 4–5 | Walk-forward annual errors for 2016–2023 and the prior-years model-selection replay |
 | 6, 10 | Paired error differences with 95% intervals |
 | 7–9 | LLM test and follow-up accuracy, 90% interval coverage, and sensitivity to seeing the futures price |
+| Report Tables 4–9 | The tables in the final report: overall accuracy, bootstrap intervals (Figure 4), volatility regimes, quarterly comparison, disagreement correlations, interval calibration and hybrid experiments |
 | 11–13 | Research extensions: v3 ridge and ensemble, LLM prompt experiments, v4–v5 physical-market and news features |
 
 It also rebuilds the comparison CSVs and charts in `model_v3/`, `model_v4/` and

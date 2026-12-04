@@ -1,7 +1,8 @@
 """Print the project's core numerical results and rebuild the comparison tables and charts.
 
-python results.py           prints the core benchmark (sections 1-10), then the v3-v5
-                            research extensions (sections 11-13). Offline, ~15 seconds.
+python results.py           prints the core benchmark (sections 1-10), then every table of the
+                            final written report (Report Tables 4-9 and the Figure 4 intervals),
+                            then the v3-v5 research extensions (sections 11-13). Offline, ~15 seconds.
 
 python results.py --train refits the v3 quant models from the downloaded sources.
 python results.py --llm reruns the pinned local checkpoint (see README for setup).
@@ -169,7 +170,169 @@ def main():
         subprocess.run([sys.executable,"-m",module],check=True,cwd=ROOT)
 
 
+def report_tables():
+    """Print Tables 4-9 and the Figure 4 intervals of the final written report.
+
+    Everything is read from committed prediction and score files, so this needs only
+    pandas and numpy (no PyTorch, no downloads) and runs in a few seconds.
+    """
+    V4, V5, RES = ROOT/"model_v4", ROOT/"model_v5", ROOT/"results"
+    ovx_limit = json.loads((V4/"weights.json").read_text())["frozen"]["threshold"]
+    llm = read(RES, "llm_test_forecasts.csv")
+    v4 = read(V4, "forecasts.csv")
+    v3 = read(OUT, "forecasts.csv")
+    net = read(V2, "network_forecasts.csv")
+    point = pd.read_csv(V4/"point_scores.csv", dtype={"period": str})
+    scores = pd.read_csv(RES/"llm_test_scores.csv")
+
+    # Matched test frame: every model on the same 229 origins.
+    t = llm[llm.split.eq("test")].copy()
+    t["two_part"] = v4.two_part.reindex(t.index)
+    t["sign_only"] = v4.sign_only.reindex(t.index)
+    t["v3_full"] = v3.full.reindex(t.index)
+    t["stress"] = v4.stress.reindex(t.index).astype(bool)
+    assert len(t) == 229 and t[["two_part", "sign_only", "v3_full"]].notna().all().all()
+
+    names = {"spot": "Persistence", "market": "Futures", "original_lstm": "Original LSTM",
+             "change_lstm": "LSTM + change features", "network": "Multi-horizon LSTM",
+             "risk": "Risk regression", "v3_full": "Extended ridge", "sign_only": "Direction + fixed size",
+             "two_part": "Two-part model", "llm_no_futures": "GPT (no futures)",
+             "llm_with_futures": "GPT + futures"}
+    alias = {"spot": "spot", "market": "market", "original_lstm": "original_lstm",
+             "change_lstm": "change_lstm", "network": "v2_lstm", "v3_full": "v3_full",
+             "sign_only": "sign_only", "two_part": "two_part"}
+
+    header("REPORT TABLE 4. Accuracy on matched origins ($/barrel)")
+    mm = pd.read_csv(RES/"presentation"/"matched_mae.csv")
+    val_mae = dict(zip(mm[mm.period.eq("Validation")].model, mm[mm.period.eq("Validation")].mae))
+    val_map = {"spot": "Spot", "market": "Futures", "original_lstm": "Original LSTM",
+               "change_lstm": "Change LSTM", "network": "v2 multi-horizon LSTM",
+               "risk": "v2 risk regression", "v3_full": "v3 ridge", "two_part": "v4 direction + size"}
+    live = scores[scores.split.eq("live")].set_index("model")
+    rows = []
+    for key, label in names.items():
+        e = t[key] - t.actual
+        move, real = t[key] - t.spot, t.actual - t.spot
+        calls = move.abs().gt(.005)
+        direction = np.nan if key == "spot" else np.sign(move[calls]).eq(np.sign(real[calls])).mean()
+        if key in val_map:
+            val = val_mae[val_map[key]]
+        elif key == "sign_only":
+            val = point.query("period=='val' and regime=='all' and model=='sign_only'").MAE.item()
+        else:
+            val = np.nan
+        if key in live.index:
+            follow = live.at[key, "MAE"]
+        else:
+            follow = point.query(f"period=='live' and regime=='all' and model=='{key}'").MAE.item()
+        rows.append({"Model": label, "Val MAE": val, "Test MAE": e.abs().mean(),
+                     "Test RMSE": np.sqrt((e**2).mean()), "Bias": e.mean(),
+                     "Direction": "—" if np.isnan(direction) else f"{direction:.1%}",
+                     "Follow-up MAE": follow})
+    print(pd.DataFrame(rows).round(2).to_string(index=False, na_rep="—"))
+    print("Validation n = 395 (GPT not run on all validation origins); test n = 229; follow-up n = 35.")
+
+    header("REPORT FIGURE 4. Paired 95% block-bootstrap intervals, model MAE minus futures MAE (test)")
+    pe = pd.read_csv(V2/"paired_errors.csv").query("split=='test' and reference=='market' and block==20")
+    pi = pd.read_csv(OUT/"paired_intervals.csv").query("period=='test' and model=='full' and block==20")
+    pl = pd.read_csv(RES/"llm_test_paired.csv").query("split=='test' and reference=='market'")
+    boot = pd.concat([
+        pe.assign(Model=pe.model.map({"risk": "Risk regression", "network": "Multi-horizon LSTM"}))
+          [["Model", "difference", "lo95", "hi95"]],
+        pi.assign(Model="Extended ridge (v3 ridge)").rename(columns={"MAE_minus_market": "difference",
+                  "low95": "lo95", "high95": "hi95"})[["Model", "difference", "lo95", "hi95"]],
+        pl.assign(Model=pl.model.map({"llm_with_futures": "GPT + futures", "llm_no_futures": "GPT (no futures)"}))
+          [["Model", "difference", "lo95", "hi95"]]])
+    print(boot.round(2).to_string(index=False))
+    print("Negative values favor the model. Circular blocks of 20 origins.")
+
+    header("REPORT TABLE 5. Test MAE by OVX regime at origin and by realized direction ($/barrel)")
+    print(f"High volatility = prior-session OVX at or above {ovx_limit:.2f} (training upper quartile).")
+    assert int(t.stress.sum()) == 130, "unexpected regime split"
+    rising = t.actual > t.spot
+    rows = []
+    for key in ["market", "original_lstm", "network", "risk", "two_part", "llm_no_futures", "llm_with_futures"]:
+        e = (t[key] - t.actual).abs()
+        rows.append({"Model": names[key], f"Ordinary (n={int((~t.stress).sum())})": e[~t.stress].mean(),
+                     f"High (n={int(t.stress.sum())})": e[t.stress].mean(),
+                     f"Rising (n={int(rising.sum())})": e[rising].mean(),
+                     f"Falling (n={int((~rising).sum())})": e[~rising].mean()})
+    print(pd.DataFrame(rows).round(2).to_string(index=False))
+    print("Direction groups use the outcome and are diagnostic only.")
+
+    header("REPORT TABLE 6. Quarterly comparison of futures and the multi-horizon LSTM")
+    q = v4[["market", "spot", "actual", "period"]].join(net.forecast_20d, how="inner")
+    q = q[q.period.isin(["val", "test"])]
+    q["quarter"] = q.index.to_period("Q")
+    rows = []
+    for quarter, g in q.groupby("quarter"):
+        if str(quarter) not in {"2025Q1", "2025Q3", "2025Q4", "2026Q1", "2026Q2"}:
+            continue
+        rows.append({"Quarter": str(quarter), "n": len(g),
+                     "Share falling": f"{(g.actual < g.spot).mean():.1%}",
+                     "Realized chg": (g.actual - g.spot).mean(), "Futures chg": (g.market - g.spot).mean(),
+                     "LSTM chg": (g.forecast_20d - g.spot).mean(),
+                     "Futures MAE": (g.market - g.actual).abs().mean(),
+                     "LSTM MAE": (g.forecast_20d - g.actual).abs().mean(),
+                     "Origins": "/".join(f"{k} {v}" for k, v in g.period.value_counts().sort_index(ascending=False).items())})
+    print(pd.DataFrame(rows).round(2).to_string(index=False))
+    print("Changes are relative to origin spot ($/barrel).")
+
+    header("REPORT TABLE 7. Correlation of each model's deviation from futures with the futures error (test)")
+    err = t.actual - t.market
+    rows = [{"Model": names[k], "corr": np.corrcoef(t[k] - t.market, err)[0, 1]}
+            for k in ["original_lstm", "change_lstm", "network", "risk", "v3_full",
+                      "llm_no_futures", "llm_with_futures"]]
+    print(pd.DataFrame(rows).round(2).to_string(index=False))
+    print("Multi-horizon LSTM, correlation of absolute values:",
+          round(np.corrcoef((t.network - t.market).abs(), err.abs())[0, 1], 2))
+
+    header("REPORT TABLE 8. Prediction-interval calibration on 229 test origins")
+    iv = pd.read_csv(RES/"llm_test_intervals.csv").query("split=='test' and volatility=='all'")
+    isc = pd.read_csv(V4/"interval_scores.csv").query("period=='test' and regime=='all'").set_index("model")
+    rows = [{"Interval": f"GPT ({'no futures' if r.condition == 'no_futures' else '+ futures'}), self-reported",
+             "Nominal": "90%", "Coverage": f"{r.coverage90:.1%}", "Mean width": r.mean_width}
+            for r in iv.itertuples()]
+    rows += [{"Interval": "Fixed historical futures errors", "Nominal": "80%",
+              "Coverage": f"{isc.at['base', 'coverage']:.1%}", "Mean width": isc.at["base", "width"]},
+             {"Interval": "Volatility-scaled futures errors (frozen)", "Nominal": "80%",
+              "Coverage": f"{isc.at['fixed', 'coverage']:.1%}", "Mean width": isc.at["fixed", "width"]}]
+    print(pd.DataFrame(rows).round(2).to_string(index=False))
+    print("\nGPT 90% coverage by OVX regime (same split as Table 5):")
+    for cond in ["no_futures", "with_futures"]:
+        inside = (t.actual >= t["low90_" + cond]) & (t.actual <= t["high90_" + cond])
+        print(f"  {cond:13s} high volatility {inside[t.stress].mean():.1%}   ordinary {inside[~t.stress].mean():.1%}")
+    gap = pd.read_csv(RES/"llm_test_sensitivity.csv").query("split=='test'").iloc[0]
+    print(f"\nGPT anchoring: mean |forecast - futures| {gap.mean_gap_to_futures_without:.2f} -> "
+          f"{gap.mean_gap_to_futures_with:.2f}; moved toward futures {gap.share_moved_toward_futures:.1%}; "
+          f"corr with futures-implied change {gap.corr_predicted_move_with_futures_move_WITHOUT:+.2f} -> "
+          f"{gap.corr_predicted_move_with_futures_move_WITH:+.2f}")
+
+    header("REPORT TABLE 9. Hybrid experiments, each on its own matched sample (MAE, $/barrel)")
+    ls = pd.read_csv(OUT/"llm_scores.csv").set_index(["period", "model"]).MAE
+    ev = pd.read_csv(V5/"event_scores.csv").set_index(["period", "model"]).MAE
+    n12 = int(pd.read_csv(OUT/"llm_scores.csv").query("period=='post_release_test'").n.iloc[0])
+    n46 = int(pd.read_csv(V5/"event_scores.csv").query("period=='test'").n.iloc[0])
+    print(pd.DataFrame([
+        {"Experiment": "50/50 GPT + extended ridge, original dates (20)",
+         "Comparison": f"GPT {ls['original_20', 'original_llm']:.2f}; ridge {ls['original_20', 'full']:.2f}; "
+                       f"futures {ls['original_20', 'market']:.2f}",
+         "Hybrid MAE": f"{ls['original_20', 'original_hybrid']:.2f}"},
+        {"Experiment": f"Local LLM + ridge, after LLM release ({n12})",
+         "Comparison": f"Ridge {ls['post_release_test', 'full']:.2f}; futures {ls['post_release_test', 'market']:.2f}",
+         "Hybrid MAE": f"{ls['post_release_test', 'hybrid']:.2f}"},
+        {"Experiment": f"LLM-extracted headline signals in ridge ({n46})",
+         "Comparison": f"Ridge + headline count {ev['test', 'quant_count']:.3f}",
+         "Hybrid MAE": f"{ev['test', 'quant_extracted']:.3f}"},
+    ]).to_string(index=False))
+    print(f"Extracted-signal correction alone: {ev['test', 'extracted']:.2f} vs futures {ev['test', 'market']:.2f}"
+          f" on the same {n46} origins.")
+    sys.stdout.flush()
+
+
 if __name__ == "__main__":
-    # Core benchmark first (sections 1-10), then the research extensions (11-13).
+    # Core benchmark first (sections 1-10), then the tables of the final written report
+    # (pandas/numpy only), then the research extensions (11-13).
     subprocess.run([sys.executable, str(ROOT / "benchmark_results.py")], check=True)
+    report_tables()
     main()
